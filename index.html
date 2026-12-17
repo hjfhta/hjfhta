@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青岚修仙 隐私政策</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 64px;
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+    background: #f4f6f3;
+    color: #1f2933;
+    line-height: 1.85;
+    font-size: 15px;
+  }
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #e3e8e2;
+    padding: 40px 44px 48px;
+    box-shadow: 0 6px 24px rgba(31, 41, 51, .06);
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #e6f2ee;
+    color: #1c6b58;
+    font-size: 12px;
+    letter-spacing: .5px;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: 1px; color: #14312a; }
+  .meta { color: #6b7a72; font-size: 13px; margin-bottom: 26px; }
+  .meta span { margin-right: 18px; }
+  h2 {
+    font-size: 17px;
+    margin: 30px 0 10px;
+    padding-left: 10px;
+    border-left: 4px solid #2f8f77;
+    color: #14312a;
+  }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #dfe6df; padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: #f1f7f4; font-weight: 600; white-space: nowrap; }
+  .note {
+    background: #f1f7f4;
+    border: 1px solid #d7e7e0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    color: #1c4a3e;
+    font-weight: 600;
+  }
+  code {
+    background: #eef2ef;
+    border-radius: 5px;
+    padding: 1px 6px;
+    font-family: Consolas, Menlo, monospace;
+    font-size: 13px;
+  }
+  a { color: #1c6b58; }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px dashed #d5ddd6;
+    color: #7c8a83;
+    font-size: 12.5px;
+    text-align: center;
+  }
+  @media (max-width: 560px) { .page { padding: 26px 20px 34px; } body { padding: 14px 10px 40px; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="badge">隐私政策 · PRIVACY POLICY</div>
+  <h1>青岚修仙 隐私政策</h1>
+  <div class="meta">
+    <span>生效日期：2026 年 12 月 17 日</span>
+    <span>适用应用：青岚修仙（<code>com.qinglan.roguelike</code>）</span>
+    <span>适用平台：Windows PC 端 / Android 端</span>
+  </div>
+
+  <p>本应用由个人开发者（以下简称“我们”）开发并发布。我们非常重视你的隐私，本政策说明本应用如何处理与你相关的信息。</p>
+  <div class="note">核心结论：本应用是一款完全离线的单机游戏，不收集、不上传、不共享任何个人信息。</div>
+
+  <h2>一、我们不收集任何个人信息</h2>
+  <p>本应用不会收集、读取或上传以下任何信息：</p>
+  <ul>
+    <li>姓名、手机号、邮箱、身份证号等身份信息；</li>
+    <li>位置信息、通讯录、相册、麦克风、摄像头、设备标识符（IMEI / Android ID / OAID 等）；</li>
+    <li>你在游戏中的操作记录、崩溃日志、统计数据等任何使用行为数据。</li>
+  </ul>
+  <p>本应用未接入任何广告 SDK、统计 SDK、推送 SDK 或其他第三方 SDK，也没有账号登录系统。</p>
+
+  <h2>二、本机保存的数据</h2>
+  <p>本应用只在你的设备本地保存以下游戏设置与进度数据，这些数据不会离开你的设备：</p>
+  <table>
+    <thead>
+      <tr><th>数据</th><th>存放位置</th><th>用途</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>按键、音量、画质等设置</td><td>应用私有目录 <code>settings.json</code></td><td>记住你的游戏设置</td></tr>
+      <tr><td>道统传承与解锁进度</td><td>应用私有目录 <code>meta_profile.json</code></td><td>保存你的养成进度</td></tr>
+    </tbody>
+  </table>
+  <p>这些文件仅存储于系统为应用分配的私有目录中，其他应用无法读取，我们及任何第三方也无法获取。</p>
+
+  <h2>三、权限与网络</h2>
+  <ul>
+    <li>本应用<strong>不申请任何 Android 系统权限</strong>（包括网络访问权限、存储权限、位置权限等）；</li>
+    <li>本应用<strong>不进行任何网络连接</strong>，无需联网即可完整游玩全部内容；</li>
+    <li>安装包内不包含任何联网或数据回传代码。</li>
+  </ul>
+
+  <h2>四、数据共享与披露</h2>
+  <p>我们不会向任何公司、组织或个人出售、出租或共享你的信息——因为我们根本不持有任何你的信息。</p>
+
+  <h2>五、数据删除</h2>
+  <p>如需删除本机保存的游戏数据，你可以：</p>
+  <ul>
+    <li>在 Android 系统“设置 → 应用 → 青岚修仙 → 存储 → 清除数据”中清除；或</li>
+    <li>直接卸载本应用。</li>
+  </ul>
+  <p>卸载或清除数据后，所有本地存档与设置将被永久删除，且我们这边没有可删除的副本（因为我们从未收集过）。</p>
+
+  <h2>六、未成年人保护</h2>
+  <p>本应用不收集任何人的个人信息，因此也不会收集未成年人的个人信息，适合各年龄段用户使用。</p>
+
+  <h2>七、本政策的更新</h2>
+  <p>如本政策发生变更，我们会在应用更新说明或本页面中予以公示，并在页面顶部更新生效日期。若未来版本加入联网功能或第三方服务，我们会提前修订本政策并明确告知。</p>
+
+  <h2>八、联系我们</h2>
+  <p>如对本政策有任何疑问，可通过以下方式联系我们：</p>
+  <ul>
+    <li>联系邮箱：<code>2427774375@qq.com</code></li>
+    <li>说明：本应用为单机离线游戏，无用户账号体系，我们无法定位或删除你的任何个人数据（因为我们不收集任何个人信息）。</li>
+  </ul>
+
+  <footer>© 2026 青岚修仙 · 本政策适用于青岚修仙全部版本</footer>
+</main>
+</body>
+</html>
